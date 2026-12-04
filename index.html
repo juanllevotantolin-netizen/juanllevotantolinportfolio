@@ -1,0 +1,356 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Portfolio audiovisual de Juan Llevot Antolin" />
+    <title>Juan Llevot Antolin | Portfolio audiovisual</title>
+
+    <!-- TIPOGRAFÍAS: cambia esta URL si quieres usar otras fuentes de Google Fonts. -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- ESTILOS GENERALES: todos los estilos están organizados en style.css. -->
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+
+  <body>
+    <!-- NAVEGACIÓN -->
+    <header class="cabecera">
+      <div class="marca">
+        <a class="logo" href="#inicio">JL<span>.</span></a>
+        <a class="contacto-movil" href="#contacto" aria-label="Contacto" title="Contacto">
+          <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="5" width="18" height="14" rx="2"></rect>
+            <path d="m4 7 8 6 8-6"></path>
+          </svg>
+        </a>
+      </div>
+      <nav class="menu" aria-label="Navegación principal">
+        <a href="#sobre-mi">Sobre mí</a>
+        <a href="#habilidades">Habilidades</a>
+        <a href="#proyectos">Proyectos</a>
+      </nav>
+      <a class="enlace-contacto" href="#contacto">Contacto ↗</a>
+      <nav class="menu-movil" aria-label="Navegación móvil">
+        <a href="#sobre-mi" aria-label="Sobre mí" title="Sobre mí">
+          <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="12" cy="8" r="3.5"></circle>
+            <path d="M5.5 20c.6-4 2.7-6 6.5-6s5.9 2 6.5 6"></path>
+          </svg>
+        </a>
+        <a href="#proyectos" aria-label="Proyectos" title="Proyectos">
+          <svg class="icono-menu" viewBox="0 0 24 24" aria-hidden="true">
+            <rect x="3" y="4" width="18" height="16" rx="2"></rect>
+            <path d="m10 9 5 3-5 3V9Z"></path>
+          </svg>
+        </a>
+      </nav>
+    </header>
+
+    <main>
+      <!--
+        VÍDEO DE PORTADA:
+        Cambia la URL del <source> por un enlace directo a un archivo .mp4.
+        También puedes usar un archivo local: ./videos/mi-video.mp4
+        El atributo poster es la imagen que aparece mientras carga el vídeo.
+      -->
+      <section class="portada" id="inicio">
+        <video
+          class="video-portada"
+          id="video-portada"
+          autoplay
+          muted
+          loop
+          playsinline
+          poster="./src/assets/cinema-camera.png"
+          aria-label="Vídeo de presentación del portfolio. Pulsa para verlo a pantalla completa."
+          tabindex="0"
+        >
+          <source
+            src="C:\Users\juanl\Desktop\pORTFOLIO web\IMG\PORTFOLIOR.mp4"
+            type="video/mp4"
+          />
+          Tu navegador no permite reproducir este vídeo.
+        </video>
+        <div class="sombra-portada"></div>
+        <div class="contenido-portada">
+          <p class="etiqueta">Realización · Cámara · Edición</p>
+          <h1>Juan Llevot<br /><span>Portfolio</span></h1>
+          <div class="pie-portada">
+            <p>Portfolio audiovisual</p>
+            <button class="boton-linea" id="abrir-video" type="button">
+              Ver vídeo a pantalla completa ↗
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- SOBRE MÍ -->
+      <section class="seccion" id="sobre-mi">
+        <div class="titulo-seccion">
+          <span>01</span>
+          <p>Sobre mí</p>
+        </div>
+        <div class="contenido-sobre-mi">
+          <h2>Perfil <em>Audiovisual</em>,<br />Con muchas ganas de <em>crear</em>.</h2>
+          <div class="bloque-sobre-mi">
+            <!-- FOTO SOBRE MÍ: cambia el src por la ruta de tu fotografía. -->
+            <img
+              class="foto-sobre-mi"
+              src="C:\Users\juanl\Desktop\pORTFOLIO web\IMG\PERFIL.jpeg"
+              alt="Fotografía de Juan Llevot Antolin"
+            />
+            <div class="texto-sobre-mi">
+              <p>
+                Soy Juan Llevot, un joven apasionado por el cine y el mundo de los rodajes. He hecho varias prácticas con equipo profesional y me gustaría llevar mis conocimientos a un ambiente laboral.
+Me encantaría participar en un equipo de rodaje, aunque otra de mis cualidades es la postproducción de vídeo.
+              </p>
+              <p>
+               ¡Gracias por el interés!
+A continuación explayo mis cualidades y enseño mis trabajos.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- HABILIDADES: cambia el src de cada una de las tres imágenes. -->
+      <section class="seccion habilidades" id="habilidades">
+        <div class="titulo-seccion">
+          <span>02</span>
+          <p>Habilidades</p>
+        </div>
+        <div class="encabezado-habilidades">
+          <h2>Mis mayores competencias</h2>
+          <p>Desde el desarrollo de guion, hasta el rodaje y el montaje</p>
+        </div>
+        <div class="lista-habilidades">
+          <article class="habilidad">
+            <span class="numero">01</span>
+            <img class="imagen-habilidad" src="C:\Users\juanl\Desktop\pORTFOLIO web\IMG\camara.jpeg" alt="Manejo de cámara" />
+            <h3>Manejo de cámara</h3>
+            <p>Versatilidad con el manejo técnico de la cámara, controlando con fluidez sus parámetros hasta encontrar la imagen perfecta.</p>
+          </article>
+          <article class="habilidad">
+            <span class="numero">02</span>
+            <img class="imagen-habilidad" src="C:\Users\juanl\Desktop\pORTFOLIO web\IMG\equipo.jpeg" />
+            <h3>Trabajo en equipo</h3>
+            <p>Gran capacidad de comunicación con los diferentes miembros del rodaje. Capaz de crear un ambiente de trabajo fluido.</p>
+          </article>
+          <article class="habilidad">
+            <span class="numero">03</span>
+            <img class="imagen-habilidad" src="C:\Users\juanl\Desktop\pORTFOLIO web\IMG\IMG_2209.JPEG" alt="Equipo propio" />
+            <h3>Edición de vídeo</h3>
+            <p>Buen manejo con los principales programas de edición de vídeo y color : DaVinci Resolve, Premiere Pro y After Effects.</p>
+          </article>
+        </div>
+      </section>
+
+      <!--
+        PROYECTOS:
+        Cambia cada href por la URL de tu vídeo en YouTube, Vimeo o tu portfolio.
+        target="_blank" hace que el vídeo se abra en una pestaña nueva.
+      -->
+      <section class="seccion" id="proyectos">
+        <div class="titulo-seccion">
+          <span>03</span>
+          <p>Proyectos seleccionados</p>
+        </div>
+        <div class="encabezado-proyectos">
+          <h2>Trabajo reciente</h2>
+          <p>Proyectos hechos con mucha ilusión.</p>
+        </div>
+        <div class="lista-proyectos">
+          <a
+            class="proyecto"
+            href="https://vimeo.com/1222710461"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="imagen-proyecto">
+              <img src="C:\Users\juanl\Desktop\pORTFOLIO web\IMG\Captura 2026-12-02 003056_1.58.1.png" alt="Proyecto Instantes" />
+              <span class="reproducir">▶</span>
+            </div>
+            <div class="datos-proyecto">
+              <span>01</span>
+              <div>
+                <p class="tipo-proyecto">Cortometraje para Cine Alcarria</p>
+                <h3>El Baile</h3>
+                <p class="descripcion-proyecto">Cortometraje rodado junto a una treintena de actores de la tercera edad y realizado por un equipo de estudiantes con roles profesionales. Yo me encargué de los roles Ayudane de Dirección y Jefe de Postproducción. Este proyecto fue realizado con la ayuda de Cine Alcarria. CONTRASEÑA: cinealcarria.</p>
+              </div>
+              <span>↗</span>
+            </div>
+          </a>
+
+          <a
+            class="proyecto"
+            href="https://vimeo.com/1252326097?fl=ip&fe=ec"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="imagen-proyecto">
+              <img src="C:\Users\juanl\Desktop\pORTFOLIO web\IMG\Todavia.jpg" alt="Proyecto En movimiento" />
+              <span class="reproducir">▶</span>
+            </div>
+            <div class="datos-proyecto">
+              <span>02</span>
+              <div>
+                <p class="tipo-proyecto">Cortometraje Alcine</p>
+                <h3>Todavía</h3>
+                <p class="descripcion-proyecto">Cortometraje realizado para una Jam organizada por Alcine. Realizado por tres personas en un fin de semana.</p>
+              </div>
+              <span>↗</span>
+            </div>
+          </a>
+
+          <a
+            class="proyecto"
+            href="https://vimeo.com/563585524?fl=pl&fe=vl"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="imagen-proyecto">
+              <img src="C:\Users\juanl\Desktop\pORTFOLIO web\IMG\prado.jpg" alt="Proyecto La otra mirada" />
+              <span class="reproducir">▶</span>
+            </div>
+            <div class="datos-proyecto">
+              <span>03</span>
+              <div>
+                <p class="tipo-proyecto">Documental cinema en curs</p>
+                <h3>Diarios de rodaje en el museo del prado</h3>
+                <p class="descripcion-proyecto">Documental realizado justo con el cineasta Jonás Trueba. Rodamos como es el proceso de restauración de las obras de arte en el museo del prado. Captamos el paréntesis que fue el Covid 19 y como lo vivió el museo.</p>
+              </div>
+              <span>↗</span>
+            </div>
+          </a>
+
+          <a
+            class="proyecto"
+            href="https://vimeo.com/1252326296?share=copy&fl=sv&fe=ci"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <div class="imagen-proyecto">
+              <img src="C:\Users\juanl\Desktop\pORTFOLIO web\IMG\reencuentro.png" alt="Proyecto Materia viva" />
+              <span class="reproducir">▶</span>
+            </div>
+            <div class="datos-proyecto">
+              <span>04</span>
+              <div>
+                <p class="tipo-proyecto">Cortometraje universitario</p>
+                <h3>El Reencuentro</h3>
+                <p class="descripcion-proyecto">Cortometraje realizado para la universidad de alcalá y grabado en sus instalaciones. Rodado por un equipo de estudiantes y contando con actrices externas.</p>
+              </div>
+              <span>↗</span>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <!-- CONTACTO -->
+    <footer class="contacto" id="contacto">
+      <p class="etiqueta">Me gustaría participar en tu equipo</p>
+      <h2>¡Rodemos Juntos!</h2>
+      <a class="correo" href="mailto:juanllevotantolin@gmail.com">
+        juanllevotantolin@gmail.com <span>↗</span>
+      </a>
+      <div class="contactos-destacados">
+        <a class="enlace-destacado" href="tel:+34 692 44 34 18">
+          <span>+34 692 44 34 18</span>
+          <span>↗</span>
+        </a>
+        <div class="fila-redes">
+          <a
+            class="enlace-destacado"
+            href="https://www.instagram.com/juanin.te?utm_source=ig_web_button_share_sheet&evlk=ZDNlZDc0MzIxNw=="
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="nombre-red">
+              <svg class="logo-red" viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4"></circle>
+                <circle class="relleno" cx="17.5" cy="6.5" r="1"></circle>
+              </svg>
+              Instagram
+            </span>
+            <span class="flecha-red">↗</span>
+          </a>
+          <a
+            class="enlace-destacado"
+            href="https://www.tiktok.com/@juanin.te?is_from_webapp=1&sender_device=pc"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="nombre-red">
+              <svg class="logo-red" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M15 4v10.5a4.5 4.5 0 1 1-3.4-4.36"></path>
+                <path d="M15 4c.45 2.38 1.83 3.63 4 4"></path>
+              </svg>
+              TikTok
+            </span>
+            <span class="flecha-red">↗</span>
+          </a>
+          <a
+            class="enlace-destacado"
+            href="https://www.linkedin.com/in/juan-llevot-antolín-09450b225?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <span class="nombre-red">
+              <svg class="logo-red relleno" viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M5.4 7.8H2.2V21h3.2V7.8ZM3.8 2a1.9 1.9 0 1 0 0 3.8A1.9 1.9 0 0 0 3.8 2ZM21.8 13.4c0-4-2.1-5.9-5-5.9-2.3 0-3.4 1.3-4 2.2V7.8H9.6V21h3.2v-6.5c0-1.7.3-3.4 2.5-3.4s2.3 2 2.3 3.5V21h3.2l1-7.6Z"
+                ></path>
+              </svg>
+              LinkedIn
+            </span>
+            <span class="flecha-red">↗</span>
+          </a>
+        </div>
+      </div>
+      <div class="pie">
+        <p>Juan Llevot Antolin © 2026</p>
+        <a href="#inicio">Volver arriba ↑</a>
+      </div>
+    </footer>
+
+    <script>
+      /*
+       * PANTALLA COMPLETA
+       * Permite abrir el vídeo pulsando sobre él o sobre el botón de la portada.
+       */
+      const videoPortada = document.getElementById("video-portada");
+      const botonVideo = document.getElementById("abrir-video");
+
+      function abrirPantallaCompleta() {
+        if (videoPortada.requestFullscreen) {
+          videoPortada.requestFullscreen();
+        } else if (videoPortada.webkitEnterFullscreen) {
+          /* Compatibilidad con Safari en iPhone. */
+          videoPortada.webkitEnterFullscreen();
+        }
+      }
+
+      videoPortada.addEventListener("click", abrirPantallaCompleta);
+      botonVideo.addEventListener("click", abrirPantallaCompleta);
+
+      videoPortada.addEventListener("keydown", function (evento) {
+        if (evento.key === "Enter" || evento.key === " ") {
+          evento.preventDefault();
+          abrirPantallaCompleta();
+        }
+      });
+
+      document.addEventListener("fullscreenchange", function () {
+        videoPortada.controls = document.fullscreenElement === videoPortada;
+      });
+    </script>
+  </body>
+</html>

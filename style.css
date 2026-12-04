@@ -1,0 +1,801 @@
+/* ================================================================
+   COLORES: cambia estas variables para modificar toda la página.
+   ================================================================ */
+:root {
+  --negro: #10100f;
+  --blanco: #f1efe9;
+  --verde: #d6ff45;
+  --violeta: #7654ad;
+  --linea: rgba(16, 16, 15, 0.18);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--blanco);
+  color: var(--negro);
+  font-family: "DM Sans", sans-serif;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3,
+p {
+  margin-top: 0;
+}
+
+::selection {
+  background: var(--verde);
+  color: var(--negro);
+}
+
+/* NAVEGACIÓN */
+.cabecera {
+  align-items: center;
+  background: rgba(241, 239, 233, 0.94);
+  border-bottom: 1px solid var(--linea);
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  height: 82px;
+  left: 0;
+  padding: 0 clamp(22px, 4vw, 64px);
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font: 700 24px "Manrope", sans-serif;
+  letter-spacing: -0.08em;
+}
+
+.logo span {
+  color: var(--violeta);
+}
+
+.marca {
+  align-items: center;
+  display: flex;
+}
+
+.contacto-movil {
+  display: none;
+}
+
+.menu {
+  display: flex;
+  gap: clamp(24px, 4vw, 56px);
+}
+
+.menu a,
+.enlace-contacto {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.enlace-contacto {
+  justify-self: end;
+}
+
+.menu-movil {
+  display: none;
+}
+
+.icono-menu {
+  fill: none;
+  height: 20px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+  width: 20px;
+}
+
+/* PORTADA
+   Para cambiar esta imagen, modifica el atributo src del <img> en #inicio. */
+.portada {
+  background: #171616;
+  color: white;
+  height: max(720px, 100vh);
+  min-height: 720px;
+  overflow: hidden;
+  padding-top: 82px;
+  position: relative;
+}
+
+.video-portada {
+  height: calc(100% - 82px);
+  inset: 82px 0 0;
+  object-fit: cover;
+  object-position: center;
+  position: absolute;
+  width: 100%;
+}
+
+.video-portada {
+  cursor: pointer;
+}
+
+.sombra-portada {
+  background:
+    linear-gradient(90deg, rgba(8, 8, 8, 0.88), rgba(8, 8, 8, 0.38) 50%, transparent 80%),
+    linear-gradient(0deg, rgba(8, 8, 8, 0.7), transparent 45%);
+  inset: 82px 0 0;
+  pointer-events: none;
+  position: absolute;
+}
+
+.contenido-portada {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  justify-content: center;
+  padding: 130px clamp(22px, 7vw, 110px) 64px;
+  pointer-events: none;
+  position: relative;
+  z-index: 2;
+}
+
+.contenido-portada button,
+.contenido-portada a {
+  pointer-events: auto;
+}
+
+.etiqueta {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.portada .etiqueta::before {
+  background: var(--verde);
+  border-radius: 50%;
+  content: "";
+  display: inline-block;
+  height: 7px;
+  margin-right: 14px;
+  width: 7px;
+}
+
+.portada h1 {
+  font: 500 clamp(64px, 9.2vw, 148px) / 0.82 "Manrope", sans-serif;
+  letter-spacing: -0.075em;
+  margin-bottom: 0;
+  max-width: 1050px;
+}
+
+.portada h1 span {
+  color: var(--verde);
+  font-family: Georgia, serif;
+  font-style: italic;
+  font-weight: 400;
+}
+
+.pie-portada {
+  align-items: end;
+  display: flex;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.pie-portada p {
+  font: 400 clamp(19px, 2vw, 28px) "Manrope", sans-serif;
+  margin-bottom: 0;
+}
+
+.boton-linea {
+  background: transparent;
+  border-bottom: 1px solid currentColor;
+  border-left: 0;
+  border-right: 0;
+  border-top: 0;
+  color: inherit;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 12px;
+  padding: 0 0 12px;
+  text-transform: uppercase;
+}
+
+/* ESTILOS COMUNES */
+.seccion {
+  padding: 105px clamp(22px, 7vw, 110px);
+}
+
+.titulo-seccion {
+  border-top: 1px solid var(--linea);
+  display: grid;
+  font-size: 11px;
+  grid-template-columns: 60px 1fr;
+  letter-spacing: 0.16em;
+  padding-top: 16px;
+  text-transform: uppercase;
+}
+
+.titulo-seccion p {
+  margin: 0;
+}
+
+/* SOBRE MÍ */
+.contenido-sobre-mi {
+  margin-left: min(14vw, 210px);
+  margin-top: 70px;
+}
+
+.contenido-sobre-mi h2,
+.encabezado-habilidades h2,
+.encabezado-proyectos h2,
+.contacto h2 {
+  font-family: "Manrope", sans-serif;
+  font-weight: 500;
+  letter-spacing: -0.055em;
+}
+
+.contenido-sobre-mi h2 {
+  font-size: clamp(42px, 5.7vw, 86px);
+  line-height: 1.04;
+}
+
+.contenido-sobre-mi h2 em {
+  color: var(--violeta);
+  font-family: Georgia, serif;
+  font-weight: 400;
+}
+
+.bloque-sobre-mi {
+  align-items: center;
+  display: grid;
+  gap: clamp(40px, 7vw, 110px);
+  grid-template-columns: minmax(220px, 330px) 1fr;
+  margin-top: 65px;
+}
+
+.foto-sobre-mi {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  height: auto;
+  object-fit: cover;
+  width: 100%;
+}
+
+.texto-sobre-mi {
+  font-size: clamp(16px, 1.5vw, 20px);
+  line-height: 1.65;
+  max-width: 690px;
+}
+
+.texto-sobre-mi p:last-child {
+  margin-bottom: 0;
+}
+
+/* HABILIDADES
+   Cada imagen se cambia en el atributo src de su tarjeta. */
+.habilidades {
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.habilidades .titulo-seccion {
+  border-color: rgba(255, 255, 255, 0.22);
+}
+
+.encabezado-habilidades,
+.encabezado-proyectos {
+  align-items: end;
+  display: flex;
+  justify-content: space-between;
+  margin: 60px 0 75px;
+}
+
+.encabezado-habilidades h2 {
+  font-size: clamp(43px, 5.5vw, 78px);
+  line-height: 1;
+  max-width: 650px;
+}
+
+.encabezado-habilidades > p,
+.encabezado-proyectos > p {
+  line-height: 1.6;
+  max-width: 330px;
+}
+
+.lista-habilidades {
+  border-top: 1px solid rgba(255, 255, 255, 0.22);
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.habilidad {
+  border-right: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 24px 38px 32px;
+}
+
+.habilidad:first-child {
+  padding-left: 0;
+}
+
+.habilidad:last-child {
+  border-right: 0;
+  padding-right: 0;
+}
+
+.numero {
+  color: rgba(255, 255, 255, 0.48);
+  font-size: 11px;
+}
+
+.imagen-habilidad {
+  aspect-ratio: 1;
+  border-radius: 50%;
+  margin: 24px 0 34px;
+  max-width: 230px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.habilidad h3 {
+  font: 500 24px "Manrope", sans-serif;
+  letter-spacing: -0.03em;
+  margin-bottom: 15px;
+}
+
+.habilidad p {
+  color: rgba(255, 255, 255, 0.58);
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* PROYECTOS
+   Sustituye el src de cada imagen y el href="#" por el enlace de tu vídeo. */
+.encabezado-proyectos h2 {
+  font-size: clamp(48px, 7vw, 104px);
+  line-height: 0.95;
+}
+
+.lista-proyectos {
+  display: grid;
+  gap: 75px 28px;
+  grid-template-columns: 1fr 1fr;
+}
+
+.proyecto:nth-child(even) {
+  margin-top: 130px;
+}
+
+.imagen-proyecto {
+  height: clamp(300px, 40vw, 580px);
+  overflow: hidden;
+  position: relative;
+}
+
+.imagen-proyecto img {
+  filter: saturate(0.65);
+  height: 100%;
+  object-fit: cover;
+  transition: 0.5s ease;
+  width: 100%;
+}
+
+.proyecto:hover .imagen-proyecto img {
+  filter: none;
+  transform: scale(1.04);
+}
+
+.reproducir {
+  align-items: center;
+  background: rgba(241, 239, 233, 0.92);
+  border-radius: 50%;
+  color: var(--negro);
+  display: flex;
+  font-size: 20px;
+  height: 76px;
+  justify-content: center;
+  left: 50%;
+  padding-left: 4px;
+  position: absolute;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 76px;
+}
+
+.datos-proyecto {
+  border-top: 1px solid var(--linea);
+  display: grid;
+  gap: 18px;
+  grid-template-columns: 34px 1fr auto;
+  padding-top: 16px;
+}
+
+.datos-proyecto > span,
+.tipo-proyecto {
+  font-size: 10px;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.datos-proyecto h3 {
+  font: 500 clamp(26px, 3vw, 43px) / 1.05 "Manrope", sans-serif;
+  letter-spacing: -0.04em;
+  margin-bottom: 12px;
+}
+
+.descripcion-proyecto {
+  color: rgba(16, 16, 15, 0.58);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* CONTACTO */
+.contacto {
+  background: var(--violeta);
+  color: white;
+  padding: 100px clamp(22px, 7vw, 110px) 28px;
+}
+
+.contacto h2 {
+  font-size: clamp(52px, 9vw, 140px);
+  line-height: 0.94;
+  margin: 28px 0 60px;
+}
+
+.correo,
+.enlace-destacado {
+  align-items: center;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.55);
+  display: flex;
+  font: 400 clamp(22px, 3.2vw, 48px) "Manrope", sans-serif;
+  justify-content: space-between;
+  padding: 17px 0;
+  transition:
+    background-color 0.2s ease,
+    padding 0.2s ease;
+}
+
+.correo {
+  border-top: 1px solid rgba(255, 255, 255, 0.55);
+}
+
+.correo:hover,
+.enlace-destacado:hover {
+  background: rgba(255, 255, 255, 0.08);
+  padding-left: 16px;
+  padding-right: 16px;
+}
+
+.nombre-red {
+  align-items: center;
+  display: flex;
+  gap: clamp(14px, 2vw, 28px);
+}
+
+.fila-redes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+.fila-redes .enlace-destacado {
+  border-right: 1px solid rgba(255, 255, 255, 0.55);
+  font-size: clamp(16px, 2.2vw, 34px);
+  padding-left: clamp(10px, 2vw, 28px);
+  padding-right: clamp(10px, 2vw, 28px);
+}
+
+.fila-redes .enlace-destacado:last-child {
+  border-right: 0;
+}
+
+.logo-red {
+  fill: none;
+  height: 0.9em;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.7;
+  width: 0.9em;
+}
+
+.logo-red.relleno {
+  fill: currentColor;
+  stroke: none;
+}
+
+.logo-red .relleno {
+  fill: currentColor;
+  stroke: none;
+}
+
+.pie {
+  align-items: center;
+  border-top: 1px solid rgba(255, 255, 255, 0.25);
+  display: grid;
+  font-size: 12px;
+  gap: 25px;
+  grid-template-columns: 1fr auto;
+  margin-top: 80px;
+  padding-top: 25px;
+}
+
+/* TABLET */
+@media (max-width: 850px) {
+  .cabecera {
+    grid-template-columns: 1fr auto;
+  }
+
+  .menu {
+    display: none;
+  }
+
+  .contenido-sobre-mi {
+    margin-left: 0;
+  }
+
+  .bloque-sobre-mi {
+    grid-template-columns: minmax(190px, 260px) 1fr;
+  }
+
+  .encabezado-habilidades,
+  .encabezado-proyectos {
+    align-items: start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .lista-habilidades {
+    grid-template-columns: 1fr;
+  }
+
+  .habilidad,
+  .habilidad:first-child,
+  .habilidad:last-child {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+    border-right: 0;
+    padding: 28px 0;
+  }
+}
+
+/* MÓVIL */
+@media (max-width: 580px) {
+  .cabecera {
+    background: rgba(241, 239, 233, 0.97);
+    grid-template-columns: 1fr auto;
+    height: 70px;
+    padding: 0 20px;
+  }
+
+  .cabecera .enlace-contacto {
+    display: none;
+  }
+
+  .menu-movil {
+    align-items: center;
+    display: flex;
+    gap: 7px;
+  }
+
+  .menu-movil a,
+  .contacto-movil {
+    align-items: center;
+    border: 1px solid var(--linea);
+    border-radius: 50%;
+    display: flex;
+    height: 39px;
+    justify-content: center;
+    width: 39px;
+  }
+
+  .marca {
+    gap: 11px;
+  }
+
+  .contacto-movil {
+    display: flex;
+  }
+
+  .portada {
+    height: 640px;
+    min-height: 640px;
+    padding-top: 70px;
+  }
+
+  .video-portada,
+  .sombra-portada {
+    inset: 70px 0 0;
+  }
+
+  .video-portada {
+    height: calc(100% - 70px);
+    object-position: 64% center;
+  }
+
+  .contenido-portada {
+    padding: 125px 22px 28px;
+  }
+
+  .portada h1 {
+    font-size: 16vw;
+  }
+
+  .pie-portada {
+    align-items: start;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .seccion {
+    padding-bottom: 48px;
+    padding-top: 48px;
+  }
+
+  .titulo-seccion {
+    grid-template-columns: 34px 1fr;
+    padding-top: 11px;
+  }
+
+  .contenido-sobre-mi {
+    margin-top: 32px;
+  }
+
+  .contenido-sobre-mi h2 {
+    font-size: 9.5vw;
+    margin-bottom: 0;
+  }
+
+  .bloque-sobre-mi {
+    align-items: start;
+    gap: 22px;
+    grid-template-columns: 115px 1fr;
+    margin-top: 30px;
+  }
+
+  .foto-sobre-mi {
+    max-width: 115px;
+  }
+
+  .texto-sobre-mi {
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  .texto-sobre-mi p {
+    margin-bottom: 10px;
+  }
+
+  .encabezado-habilidades,
+  .encabezado-proyectos {
+    gap: 12px;
+    margin: 32px 0 38px;
+  }
+
+  .encabezado-habilidades h2,
+  .encabezado-proyectos h2 {
+    font-size: 10vw;
+    margin-bottom: 0;
+  }
+
+  .encabezado-habilidades > p,
+  .encabezado-proyectos > p {
+    font-size: 13px;
+    margin-bottom: 0;
+  }
+
+  .habilidad,
+  .habilidad:first-child,
+  .habilidad:last-child {
+    align-items: center;
+    display: grid;
+    gap: 5px 20px;
+    grid-template-columns: 88px 1fr;
+    padding: 20px 0;
+  }
+
+  .habilidad .numero {
+    display: none;
+  }
+
+  .imagen-habilidad {
+    grid-row: 1 / span 2;
+    margin: 0;
+    width: 88px;
+  }
+
+  .habilidad h3 {
+    font-size: 19px;
+    margin: 0;
+  }
+
+  .habilidad p {
+    font-size: 12px;
+    line-height: 1.45;
+    margin: 0;
+  }
+
+  .lista-proyectos {
+    gap: 38px;
+    grid-template-columns: 1fr;
+  }
+
+  .proyecto:nth-child(even) {
+    margin-top: 0;
+  }
+
+  .imagen-proyecto {
+    height: 58vw;
+    max-height: 300px;
+  }
+
+  .reproducir {
+    height: 56px;
+    width: 56px;
+  }
+
+  .datos-proyecto {
+    padding-top: 12px;
+  }
+
+  .datos-proyecto h3 {
+    font-size: 25px;
+    margin-bottom: 6px;
+  }
+
+  .descripcion-proyecto {
+    font-size: 12px;
+    margin-bottom: 0;
+  }
+
+  .contacto {
+    padding-bottom: 24px;
+    padding-top: 50px;
+  }
+
+  .contacto h2 {
+    font-size: 14vw;
+    margin: 18px 0 38px;
+  }
+
+  .pie {
+    gap: 16px;
+    grid-template-columns: 1fr;
+    margin-top: 48px;
+  }
+
+  .fila-redes .enlace-destacado {
+    font-size: 13px;
+    justify-content: center;
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+
+  .fila-redes .enlace-destacado:hover {
+    padding-left: 4px;
+    padding-right: 4px;
+  }
+
+  .fila-redes .nombre-red {
+    gap: 6px;
+  }
+
+  .fila-redes .flecha-red {
+    display: none;
+  }
+}

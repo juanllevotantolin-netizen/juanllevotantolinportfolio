@@ -1,0 +1,10 @@
+{
+  "description": "Portfolio web personal para presentar proyectos, habilidades y experiencia de forma profesional y atractiva.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
